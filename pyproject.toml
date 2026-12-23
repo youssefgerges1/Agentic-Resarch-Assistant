@@ -22,7 +22,11 @@ dependencies = [
     "pytest",
     "sqlalchemy",
     "psycopg[binary]",
-
+    "langchain-google-genai" ,  # For Gemini API
+    "langchain-openai",         # For OpenAI
+    "langchain-openai",         # For OpenAI
+    "langchain-groq",           # For Groq
+    "langchain-ollama",         # For local Ollama models
 ]
 
 [tool.setuptools.packages.find]
